@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<!DOCTYPE lmms-project>
+<lmms-project type="instrumenttracksettings" creator="LMMS" version="1.0" creatorversion="1.2.2">
+  <head/>
+  <instrumenttracksettings type="0" muted="0" solo="0" name="Kicker">
+    <instrumenttrack basenote="48" pitch="0" pitchrange="1" pan="0" vol="100" usemasterpitch="1" fxch="0">
+      <instrument name="kicker">
+        <kicker dist="1.6" decay="540" startfreq="274" env="0.163" noise="0.66" decay_denominator="4" version="1" click="0.2" startnote="1" slope="0.06" decay_syncmode="0" decay_numerator="4" endfreq="37" endnote="0" distend="0.8" gain="1"/>
+      </instrument>
+      <eldata ftype="0" fres="1.98" fcut="2856" fwet="1">
+        <elvol latt="0" userwavefile="" rel="0.1" lspd_numerator="4" sustain="0" x100="0" lspd="0.1" att="0" dec="0.324" lpdel="0" pdel="0" amt="1" hold="0" lshp="0" lamt="0" ctlenvamt="0" lspd_syncmode="0" lspd_denominator="4"/>
+        <elcut latt="0" userwavefile="" rel="0.1" lspd_numerator="4" sustain="0.5" x100="0" lspd="0.1" att="0" dec="0.5" lpdel="0" pdel="0" amt="0" hold="0.5" lshp="0" lamt="0" ctlenvamt="0" lspd_syncmode="0" lspd_denominator="4"/>
+        <elres latt="0" userwavefile="" rel="0.1" lspd_numerator="4" sustain="0.5" x100="0" lspd="0.1" att="0" dec="0.5" lpdel="0" pdel="0" amt="0" hold="0.5" lshp="0" lamt="0" ctlenvamt="0" lspd_syncmode="0" lspd_denominator="4"/>
+      </eldata>
+      <chordcreator chord="0" chord-enabled="0" chordrange="1"/>
+      <arpeggiator arp-enabled="0" arpmode="0" arpskip="0" arpmiss="0" arptime="200" arpgate="100" arpcycle="0" arptime_numerator="4" arp="0" arprange="1" arpdir="0" arptime_denominator="4" arptime_syncmode="0"/>
+      <midiport inputchannel="0" fixedoutputnote="-1" fixedinputvelocity="-1" outputcontroller="0" outputchannel="1" inputcontroller="0" fixedoutputvelocity="-1" writable="0" readable="0" basevelocity="63" outputprogram="1"/>
+      <fxchain numofeffects="1" enabled="1">
+        <effect autoquit="1" gate="0" autoquit_syncmode="0" autoquit_numerator="4" autoquit_denominator="4" name="ladspaeffect" on="1" wet="1">
+          <ladspacontrols ports="10">
+            <port02 data="-7.65"/>
+            <port03 data="-6.93"/>
+            <port04 data="-6.75"/>
+            <port05 data="0"/>
+            <port06 data="0"/>
+            <port07 data="0"/>
+            <port08 data="0"/>
+            <port09 data="0"/>
+            <port010 data="0"/>
+            <port011 data="0"/>
+          </ladspacontrols>
+          <key>
+            <attribute value="caps" name="file"/>
+            <attribute value="Eq2x2" name="plugin"/>
+          </key>
+        </effect>
+      </fxchain>
+    </instrumenttrack>
+  </instrumenttracksettings>
+</lmms-project>
